@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="468" height="328" viewBox="0 0 468 328" role="img" aria-labelledby="t d">
 <title id="t">6,419 contributions · 3D</title>
-<desc id="d">Isometric 3D chart of contributions per day from 2025-12-21 to 2026-12-25.</desc>
+<desc id="d">Isometric 3D chart of contributions per day from 2025-12-21 to 2026-12-26.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.b{transform-box:fill-box;transform-origin:50% 100%;animation:grow .7s cubic-bezier(.2,.9,.3,1.15) both}@keyframes grow{from{transform:scaleY(0);opacity:.2}to{transform:scaleY(1);opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <text x="12" y="22" font-size="15" font-weight="600" fill="#e6edf3">6,419 contributions · 3D</text>
-<text x="12" y="40" font-size="11" fill="#9198a1">2025-12-21 → 2026-12-25</text>
+<text x="12" y="40" font-size="11" fill="#9198a1">2025-12-21 → 2026-12-26</text>
 <polygon points="69.6,64 75.65,67.53 69.6,71.06 63.55,67.53" fill="#21262d"/>
 <g class="b" style="animation-delay:0ms"><title>11 on 2025-12-22</title><polygon points="56.35,62.22 62.4,65.75 62.4,75.26 56.35,71.73" fill="#005527"/><polygon points="62.4,65.75 68.45,62.22 68.45,71.73 62.4,75.26" fill="#00411e"/><polygon points="62.4,58.69 68.45,62.22 62.4,65.75 56.35,62.22" fill="#006d32"/></g>
 <polygon points="76.8,68.2 82.85,71.73 76.8,75.26 70.75,71.73" fill="#21262d"/>
@@ -374,7 +374,8 @@
 <g class="b" style="animation-delay:1664ms"><title>91 on 2026-12-24</title><polygon points="409.15,276.61 415.2,280.14 415.2,306.26 409.15,302.73" fill="#2ca541"/><polygon points="415.2,280.14 421.25,276.61 421.25,302.73 415.2,306.26" fill="#227f32"/><polygon points="415.2,273.08 421.25,276.61 415.2,280.14 409.15,276.61" fill="#39d353"/></g>
 <g class="b" style="animation-delay:1632ms"><title>13 on 2026-12-19</title><polygon points="387.55,296.74 393.6,300.27 393.6,310.46 387.55,306.93" fill="#1e8133"/><polygon points="393.6,300.27 399.65,296.74 399.65,306.93 393.6,310.46" fill="#176427"/><polygon points="393.6,293.21 399.65,296.74 393.6,300.27 387.55,296.74" fill="#26a641"/></g>
 <g class="b" style="animation-delay:1664ms"><title>110 on 2026-12-25</title><polygon points="401.95,278.03 408,281.56 408,310.46 401.95,306.93" fill="#2ca541"/><polygon points="408,281.56 414.05,278.03 414.05,306.93 408,310.46" fill="#227f32"/><polygon points="408,274.5 414.05,278.03 408,281.56 401.95,278.03" fill="#39d353"/></g>
+<polygon points="400.8,307.6 406.85,311.13 400.8,314.66 394.75,311.13" fill="#21262d"/>
 <text x="12" y="284" font-size="11" fill="#9198a1">Busiest day 2026-12-17 (256)</text>
 <text x="12" y="300" font-size="11" fill="#9198a1">Longest streak 45 days</text>
-<text x="12" y="316" font-size="11" fill="#9198a1">Active on 285 of 370 days</text>
+<text x="12" y="316" font-size="11" fill="#9198a1">Active on 285 of 371 days</text>
 </svg>
