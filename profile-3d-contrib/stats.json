@@ -1,18 +1,18 @@
 {
-  "start": "2025-12-21",
-  "end": "2026-12-26",
+  "start": "2025-12-28",
+  "end": "2026-12-27",
   "window": "year",
   "cropped": false,
-  "firstActive": "2025-12-22",
-  "lastActive": "2026-12-25",
-  "total": 6419,
+  "firstActive": "2025-12-30",
+  "lastActive": "2026-12-27",
+  "total": 6370,
   "max": 256,
   "busiest": {
     "date": "2026-12-17",
     "count": 256
   },
-  "activeDays": 285,
-  "longest": 45,
-  "current": 45,
+  "activeDays": 281,
+  "longest": 47,
+  "current": 47,
   "timezone": "UTC"
 }
